@@ -20,7 +20,7 @@ int main(int argc, char* argv[])
 	gfxInitDefault();
 	consoleInit(GFX_BOTTOM, NULL);
 
-	printf("Java RPG 3DS!\n");
+	printf("Java RPG 3DS\n");
 
 	// Main loop
 	while (aptMainLoop())
@@ -32,10 +32,20 @@ int main(int argc, char* argv[])
 		// Your code goes here
 		u32 kDown = hidKeysDown();
 		u32 kUp = hidKeysUp();
-		if (kUp) {
+		u32 kHeld = hidKeysHeld();
+		if (kDown & KEY_UP) {
 			printf("up arrow pressed\n");
 		}
-		if (kDown & KEY_DOWN)
+		if (kDown & KEY_DOWN) {
+			printf("down arrow pressed\n");
+		}
+		if (kDown & KEY_LEFT) {
+			printf("left arrow pressed\n");
+		}
+		if (kDown & KEY_RIGHT) {
+			printf("right arrow pressed\n");
+		}
+		if (kDown & KEY_START)
 			break; // break in order to return to hbmenu
 	}
 

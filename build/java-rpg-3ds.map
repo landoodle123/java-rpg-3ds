@@ -1614,7 +1614,7 @@ Linker script and memory map
                 0x00100000                        PROVIDE (__start__ = 0x100000)
                 0x00100000                        . = __start__
 
-.text           0x00100000     0xe57c
+.text           0x00100000     0xe5ec
  *(.crt0)
  .crt0          0x00100000       0x94 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu/3dsx_crt0.o
                 0x00100000                _start
@@ -1650,932 +1650,931 @@ Linker script and memory map
  .text.frame_dummy
                 0x001008ec       0x2c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crtbegin.o
  .text.startup.main
-                0x00100918       0x88 main.o
+                0x00100918       0xfc main.o
                 0x00100918                main
  .text.consoleDrawChar
-                0x001009a0      0x1c8 C:/devkitPro/libctru/lib\libctru.a(console.o)
-                0x001009a0                consoleDrawChar
+                0x00100a14      0x1c8 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x00100a14                consoleDrawChar
  .text.consolePrintChar
-                0x00100b68      0x170 C:/devkitPro/libctru/lib\libctru.a(console.o)
-                0x00100b68                consolePrintChar
+                0x00100bdc      0x170 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x00100bdc                consolePrintChar
  .text.con_write
-                0x00100cd8      0xcc8 C:/devkitPro/libctru/lib\libctru.a(console.o)
-                0x00100cd8                con_write
- .text.newRow   0x001019a0       0xfc C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x00100d4c      0xcc8 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x00100d4c                con_write
+ .text.newRow   0x00101a14       0xfc C:/devkitPro/libctru/lib\libctru.a(console.o)
  .text.consoleInit
-                0x00101a9c      0x180 C:/devkitPro/libctru/lib\libctru.a(console.o)
-                0x00101a9c                consoleInit
+                0x00101b10      0x180 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x00101b10                consoleInit
  .text.gfxPresentFramebuffer
-                0x00101c1c       0xcc C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00101c90       0xcc C:/devkitPro/libctru/lib\libctru.a(gfx.o)
  .text.gfxIsWide
-                0x00101ce8       0x1c C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x00101ce8                gfxIsWide
+                0x00101d5c       0x1c C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00101d5c                gfxIsWide
  .text.gfxSetScreenFormat
-                0x00101d04       0xf8 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x00101d04                gfxSetScreenFormat
+                0x00101d78       0xf8 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00101d78                gfxSetScreenFormat
  .text.gfxSetDoubleBuffering
-                0x00101dfc       0x10 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x00101dfc                gfxSetDoubleBuffering
- .text.gfxInit  0x00101e0c       0xd8 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x00101e0c                gfxInit
+                0x00101e70       0x10 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00101e70                gfxSetDoubleBuffering
+ .text.gfxInit  0x00101e80       0xd8 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00101e80                gfxInit
  .text.gfxInitDefault
-                0x00101ee4       0x10 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x00101ee4                gfxInitDefault
- .text.gfxExit  0x00101ef4       0xb8 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x00101ef4                gfxExit
+                0x00101f58       0x10 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00101f58                gfxInitDefault
+ .text.gfxExit  0x00101f68       0xb8 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00101f68                gfxExit
  .text.gfxGetFramebuffer
-                0x00101fac       0xa0 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x00101fac                gfxGetFramebuffer
+                0x00102020       0xa0 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00102020                gfxGetFramebuffer
  .text.gfxFlushBuffers
-                0x0010204c      0x100 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x0010204c                gfxFlushBuffers
+                0x001020c0      0x100 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x001020c0                gfxFlushBuffers
  .text.gfxSwapBuffers
-                0x0010214c       0x50 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x0010214c                gfxSwapBuffers
+                0x001021c0       0x50 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x001021c0                gfxSwapBuffers
  .text.gfxSwapBuffersGpu
-                0x0010219c       0x50 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
-                0x0010219c                gfxSwapBuffersGpu
+                0x00102210       0x50 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00102210                gfxSwapBuffersGpu
  .text.aptConvertScreenForCapture
-                0x001021ec      0x180 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00102260      0x180 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .text.aptDspSleep
-                0x0010236c        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x0010236c                aptDspSleep
+                0x001023e0        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x001023e0                aptDspSleep
  .text.aptDspWakeup
-                0x00102374        0x4 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00102374                aptDspWakeup
+                0x001023e8        0x4 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x001023e8                aptDspWakeup
  .text.aptDspCancel
-                0x00102378        0x4 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00102378                aptDspCancel
+                0x001023ec        0x4 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x001023ec                aptDspCancel
  .text.aptSendCommand
-                0x0010237c      0x138 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x0010237c                aptSendCommand
- *fill*         0x001024b4        0x4 
+                0x001023f0      0x138 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x001023f0                aptSendCommand
  .text.aptExitProcess
-                0x001024b8       0x44 C:/devkitPro/libctru/lib\libctru.a(apt.o)
- .text.aptExit  0x001024fc      0x394 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x001024fc                aptExit
+                0x00102528       0x44 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+ .text.aptExit  0x0010256c      0x394 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010256c                aptExit
  .text.aptHandleSleep
-                0x00102890       0xd8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00102890                aptHandleSleep
+                0x00102900       0xd8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00102900                aptHandleSleep
  .text.APT_SleepIfShellClosed
-                0x00102968       0x84 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00102968                APT_SleepIfShellClosed
+                0x001029d8       0x84 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x001029d8                APT_SleepIfShellClosed
  .text.aptSetSleepAllowed
-                0x001029ec       0x78 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x001029ec                aptSetSleepAllowed
+                0x00102a5c       0x78 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00102a5c                aptSetSleepAllowed
  .text.APT_UnlockTransition
-                0x00102a64       0x84 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00102a64                APT_UnlockTransition
+                0x00102ad4       0x84 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00102ad4                APT_UnlockTransition
  .text.aptEventHandler
-                0x00102ae8      0x470 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00102b58      0x470 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .text.APT_ReceiveParameter
-                0x00102f58       0xbc C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00102f58                APT_ReceiveParameter
+                0x00102fc8       0xbc C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00102fc8                APT_ReceiveParameter
  .text.aptReceiveParameter.constprop.0
-                0x00103014       0xb0 C:/devkitPro/libctru/lib\libctru.a(apt.o)
- *fill*         0x001030c4        0x4 
+                0x00103084       0xb0 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+ *fill*         0x00103134        0x4 
  .text.aptScreenTransfer
-                0x001030c8      0x294 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00103138      0x294 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .text.aptWaitForWakeUp.isra.0
-                0x0010335c      0x2d0 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x001033cc      0x2d0 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .text.aptJumpToHomeMenu
-                0x0010362c       0xf4 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x0010362c                aptJumpToHomeMenu
+                0x0010369c       0xf4 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010369c                aptJumpToHomeMenu
  .text.aptMainLoop
-                0x00103720       0x58 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00103720                aptMainLoop
- .text.aptInit  0x00103778      0x240 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x00103778                aptInit
+                0x00103790       0x58 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00103790                aptMainLoop
+ .text.aptInit  0x001037e8      0x240 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x001037e8                aptInit
  .text.APT_CheckNew3DS
-                0x001039b8       0x90 C:/devkitPro/libctru/lib\libctru.a(apt.o)
-                0x001039b8                APT_CheckNew3DS
+                0x00103a28       0x90 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00103a28                APT_CheckNew3DS
  .text.gspHardwareInit
-                0x00103a48      0xc70 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
- .text.gspInit  0x001046b8      0x288 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x001046b8                gspInit
- .text.gspExit  0x00104940      0x104 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104940                gspExit
+                0x00103ab8      0xc70 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+ .text.gspInit  0x00104728      0x288 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104728                gspInit
+ .text.gspExit  0x001049b0      0x104 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x001049b0                gspExit
  .text.gspHasGpuRight
-                0x00104a44       0x10 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104a44                gspHasGpuRight
+                0x00104ab4       0x10 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104ab4                gspHasGpuRight
  .text.gspPresentBuffer
-                0x00104a54       0xa4 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104a54                gspPresentBuffer
+                0x00104ac4       0xa4 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104ac4                gspPresentBuffer
  .text.gspWaitForEvent
-                0x00104af8       0x50 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104af8                gspWaitForEvent
+                0x00104b68       0x50 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104b68                gspWaitForEvent
  .text.gxCmdQueueInterrupt
-                0x00104b48        0x4 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104b48                gxCmdQueueInterrupt
+                0x00104bb8        0x4 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104bb8                gxCmdQueueInterrupt
  .text.gspEventThreadMain
-                0x00104b4c      0x154 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104bbc      0x154 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
  .text.GSPGPU_FlushDataCache
-                0x00104ca0       0x50 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104ca0                GSPGPU_FlushDataCache
+                0x00104d10       0x50 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104d10                GSPGPU_FlushDataCache
  .text.GSPGPU_SetLcdForceBlack
-                0x00104cf0       0x34 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104cf0                GSPGPU_SetLcdForceBlack
+                0x00104d60       0x34 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104d60                GSPGPU_SetLcdForceBlack
  .text.GSPGPU_AcquireRight
-                0x00104d24       0x84 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104d24                GSPGPU_AcquireRight
+                0x00104d94       0x84 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104d94                GSPGPU_AcquireRight
  .text.GSPGPU_ReleaseRight
-                0x00104da8       0x64 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104da8                GSPGPU_ReleaseRight
+                0x00104e18       0x64 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104e18                GSPGPU_ReleaseRight
  .text.GSPGPU_ImportDisplayCaptureInfo
-                0x00104e0c       0x7c C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104e0c                GSPGPU_ImportDisplayCaptureInfo
+                0x00104e7c       0x7c C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104e7c                GSPGPU_ImportDisplayCaptureInfo
  .text.GSPGPU_SaveVramSysArea
-                0x00104e88       0x2c C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104e88                GSPGPU_SaveVramSysArea
+                0x00104ef8       0x2c C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104ef8                GSPGPU_SaveVramSysArea
  .text.GSPGPU_RestoreVramSysArea
-                0x00104eb4       0x2c C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
-                0x00104eb4                GSPGPU_RestoreVramSysArea
+                0x00104f24       0x2c C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00104f24                GSPGPU_RestoreVramSysArea
  .text.hidShouldUseIrrst
-                0x00104ee0       0x24 C:/devkitPro/libctru/lib\libctru.a(hid.o)
-                0x00104ee0                hidShouldUseIrrst
- .text.hidInit  0x00104f04      0x1cc C:/devkitPro/libctru/lib\libctru.a(hid.o)
-                0x00104f04                hidInit
- .text.hidExit  0x001050d0       0xe8 C:/devkitPro/libctru/lib\libctru.a(hid.o)
-                0x001050d0                hidExit
+                0x00104f50       0x24 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x00104f50                hidShouldUseIrrst
+ .text.hidInit  0x00104f74      0x1cc C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x00104f74                hidInit
+ .text.hidExit  0x00105140       0xe8 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x00105140                hidExit
  .text.hidScanInput
-                0x001051b8      0x2a0 C:/devkitPro/libctru/lib\libctru.a(hid.o)
-                0x001051b8                hidScanInput
+                0x00105228      0x2a0 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x00105228                hidScanInput
  .text.hidKeysDown
-                0x00105458       0x10 C:/devkitPro/libctru/lib\libctru.a(hid.o)
-                0x00105458                hidKeysDown
+                0x001054c8       0x10 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x001054c8                hidKeysDown
  .text.hidKeysUp
-                0x00105468       0x10 C:/devkitPro/libctru/lib\libctru.a(hid.o)
-                0x00105468                hidKeysUp
+                0x001054d8       0x10 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x001054d8                hidKeysUp
  .text.irrstInit
-                0x00105478      0x1a4 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
-                0x00105478                irrstInit
+                0x001054e8      0x1a4 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+                0x001054e8                irrstInit
  .text.irrstExit
-                0x0010561c       0xdc C:/devkitPro/libctru/lib\libctru.a(irrst.o)
-                0x0010561c                irrstExit
+                0x0010568c       0xdc C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+                0x0010568c                irrstExit
  .text.irrstScanInput
-                0x001056f8       0xb4 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
-                0x001056f8                irrstScanInput
+                0x00105768       0xb4 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+                0x00105768                irrstScanInput
  .text.irrstKeysHeld
-                0x001057ac       0x24 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
-                0x001057ac                irrstKeysHeld
+                0x0010581c       0x24 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+                0x0010581c                irrstKeysHeld
  .text.__libctru_init
-                0x001057d0       0x38 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
-                0x001057d0                __libctru_init
+                0x00105840       0x38 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
+                0x00105840                __libctru_init
  .text.__system_initArgv
-                0x00105808      0x16c C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
-                0x00105808                __system_initArgv
+                0x00105878      0x16c C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
+                0x00105878                __system_initArgv
  .text.__syscall_getreent
-                0x00105974       0x30 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x00105974                __syscall_getreent
+                0x001059e4       0x30 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x001059e4                __syscall_getreent
  .text.__syscall_lock_acquire
-                0x001059a4        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x001059a4                __syscall_lock_acquire
+                0x00105a14        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x00105a14                __syscall_lock_acquire
  .text.__syscall_lock_release
-                0x001059a8        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x001059a8                __syscall_lock_release
+                0x00105a18        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x00105a18                __syscall_lock_release
  .text.__syscall_lock_acquire_recursive
-                0x001059ac        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x001059ac                __syscall_lock_acquire_recursive
+                0x00105a1c        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x00105a1c                __syscall_lock_acquire_recursive
  .text.__syscall_lock_release_recursive
-                0x001059b0        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x001059b0                __syscall_lock_release_recursive
+                0x00105a20        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x00105a20                __syscall_lock_release_recursive
  .text.__syscall_exit
-                0x001059b4        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x001059b4                __syscall_exit
+                0x00105a24        0x4 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x00105a24                __syscall_exit
  .text.initThreadVars
-                0x001059b8       0x54 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x001059b8                initThreadVars
+                0x00105a28       0x54 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x00105a28                initThreadVars
  .text.__system_initSyscalls
-                0x00105a0c       0x80 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
-                0x00105a0c                __system_initSyscalls
+                0x00105a7c       0x80 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x00105a7c                __system_initSyscalls
  .text.svcControlMemory
-                0x00105a8c       0x20 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105a8c                svcControlMemory
+                0x00105afc       0x20 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105afc                svcControlMemory
  .text.svcQueryMemory
-                0x00105aac       0x30 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105aac                svcQueryMemory
+                0x00105b1c       0x30 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105b1c                svcQueryMemory
  .text.svcExitProcess
-                0x00105adc        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105adc                svcExitProcess
+                0x00105b4c        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105b4c                svcExitProcess
  .text.svcCreateThread
-                0x00105ae4       0x20 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105ae4                svcCreateThread
+                0x00105b54       0x20 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105b54                svcCreateThread
  .text.svcExitThread
-                0x00105b04        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b04                svcExitThread
- .text.svcSleepThread
-                0x00105b0c        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b0c                svcSleepThread
- .text.svcReleaseMutex
-                0x00105b14        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b14                svcReleaseMutex
- .text.svcCreateEvent
-                0x00105b1c       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b1c                svcCreateEvent
- .text.svcSignalEvent
-                0x00105b30        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b30                svcSignalEvent
- .text.svcClearEvent
-                0x00105b38        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b38                svcClearEvent
- .text.svcMapMemoryBlock
-                0x00105b40        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b40                svcMapMemoryBlock
- .text.svcUnmapMemoryBlock
-                0x00105b48        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b48                svcUnmapMemoryBlock
- .text.svcCreateAddressArbiter
-                0x00105b50       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b50                svcCreateAddressArbiter
- .text.svcArbitrateAddressNoTimeout
-                0x00105b64        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b64                svcArbitrateAddressNoTimeout
- .text.svcCloseHandle
-                0x00105b6c        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b6c                svcCloseHandle
- .text.svcWaitSynchronization
                 0x00105b74        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b74                svcWaitSynchronization
+                0x00105b74                svcExitThread
+ .text.svcSleepThread
+                0x00105b7c        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105b7c                svcSleepThread
+ .text.svcReleaseMutex
+                0x00105b84        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105b84                svcReleaseMutex
+ .text.svcCreateEvent
+                0x00105b8c       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105b8c                svcCreateEvent
+ .text.svcSignalEvent
+                0x00105ba0        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105ba0                svcSignalEvent
+ .text.svcClearEvent
+                0x00105ba8        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105ba8                svcClearEvent
+ .text.svcMapMemoryBlock
+                0x00105bb0        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105bb0                svcMapMemoryBlock
+ .text.svcUnmapMemoryBlock
+                0x00105bb8        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105bb8                svcUnmapMemoryBlock
+ .text.svcCreateAddressArbiter
+                0x00105bc0       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105bc0                svcCreateAddressArbiter
+ .text.svcArbitrateAddressNoTimeout
+                0x00105bd4        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105bd4                svcArbitrateAddressNoTimeout
+ .text.svcCloseHandle
+                0x00105bdc        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105bdc                svcCloseHandle
+ .text.svcWaitSynchronization
+                0x00105be4        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105be4                svcWaitSynchronization
  .text.svcWaitSynchronizationN
-                0x00105b7c       0x28 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105b7c                svcWaitSynchronizationN
+                0x00105bec       0x28 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105bec                svcWaitSynchronizationN
  .text.svcDuplicateHandle
-                0x00105ba4       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105ba4                svcDuplicateHandle
+                0x00105c14       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105c14                svcDuplicateHandle
  .text.svcConnectToPort
-                0x00105bb8       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105bb8                svcConnectToPort
+                0x00105c28       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105c28                svcConnectToPort
  .text.svcSendSyncRequest
-                0x00105bcc        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105bcc                svcSendSyncRequest
+                0x00105c3c        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105c3c                svcSendSyncRequest
  .text.svcGetResourceLimit
-                0x00105bd4       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105bd4                svcGetResourceLimit
+                0x00105c44       0x14 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105c44                svcGetResourceLimit
  .text.svcGetResourceLimitLimitValues
-                0x00105be8        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105be8                svcGetResourceLimitLimitValues
+                0x00105c58        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105c58                svcGetResourceLimitLimitValues
  .text.svcGetResourceLimitCurrentValues
-                0x00105bf0        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105bf0                svcGetResourceLimitCurrentValues
+                0x00105c60        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105c60                svcGetResourceLimitCurrentValues
  .text.svcBreak
-                0x00105bf8        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
-                0x00105bf8                svcBreak
+                0x00105c68        0x8 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00105c68                svcBreak
  .text.initSystem
-                0x00105c00       0x50 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
-                0x00105c00                initSystem
+                0x00105c70       0x50 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
+                0x00105c70                initSystem
  .text.__ctru_exit
-                0x00105c50       0x14 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
-                0x00105c50                __ctru_exit
+                0x00105cc0       0x14 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
+                0x00105cc0                __ctru_exit
  .text._ZL21addrMapNodeComparatorPK11rbtree_nodeS1_
-                0x00105c64       0x24 C:/devkitPro/libctru/lib\libctru.a(linear.o)
+                0x00105cd4       0x24 C:/devkitPro/libctru/lib\libctru.a(linear.o)
  .text._ZL21addrMapNodeDestructorP11rbtree_node
-                0x00105c88        0x4 C:/devkitPro/libctru/lib\libctru.a(linear.o)
+                0x00105cf8        0x4 C:/devkitPro/libctru/lib\libctru.a(linear.o)
  .text.linearMemAlign
-                0x00105c8c      0x12c C:/devkitPro/libctru/lib\libctru.a(linear.o)
-                0x00105c8c                linearMemAlign
+                0x00105cfc      0x12c C:/devkitPro/libctru/lib\libctru.a(linear.o)
+                0x00105cfc                linearMemAlign
  .text.linearAlloc
-                0x00105db8        0x8 C:/devkitPro/libctru/lib\libctru.a(linear.o)
-                0x00105db8                linearAlloc
+                0x00105e28        0x8 C:/devkitPro/libctru/lib\libctru.a(linear.o)
+                0x00105e28                linearAlloc
  .text.linearFree
-                0x00105dc0       0x5c C:/devkitPro/libctru/lib\libctru.a(linear.o)
-                0x00105dc0                linearFree
+                0x00105e30       0x5c C:/devkitPro/libctru/lib\libctru.a(linear.o)
+                0x00105e30                linearFree
  .text._ZN7MemPool13CoalesceRightEP8MemBlock
-                0x00105e1c       0x88 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
-                0x00105e1c                _ZN7MemPool13CoalesceRightEP8MemBlock
+                0x00105e8c       0x88 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+                0x00105e8c                _ZN7MemPool13CoalesceRightEP8MemBlock
  .text._ZN7MemPool8AllocateER8MemChunkmi
-                0x00105ea4      0x178 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
-                0x00105ea4                _ZN7MemPool8AllocateER8MemChunkmi
+                0x00105f14      0x178 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+                0x00105f14                _ZN7MemPool8AllocateER8MemChunkmi
  .text._ZN7MemPool10DeallocateERK8MemChunk
-                0x0010601c      0x118 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
-                0x0010601c                _ZN7MemPool10DeallocateERK8MemChunk
+                0x0010608c      0x118 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+                0x0010608c                _ZN7MemPool10DeallocateERK8MemChunk
  .text._ZN7MemPool12GetFreeSpaceEv
-                0x00106134       0x30 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
-                0x00106134                _ZN7MemPool12GetFreeSpaceEv
+                0x001061a4       0x30 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+                0x001061a4                _ZN7MemPool12GetFreeSpaceEv
  .text._ZL21addrMapNodeComparatorPK11rbtree_nodeS1_
-                0x00106164       0x24 C:/devkitPro/libctru/lib\libctru.a(vram.o)
+                0x001061d4       0x24 C:/devkitPro/libctru/lib\libctru.a(vram.o)
  .text._ZL21addrMapNodeDestructorP11rbtree_node
-                0x00106188        0x4 C:/devkitPro/libctru/lib\libctru.a(vram.o)
+                0x001061f8        0x4 C:/devkitPro/libctru/lib\libctru.a(vram.o)
  .text.vramMemAlignAt
-                0x0010618c      0x248 C:/devkitPro/libctru/lib\libctru.a(vram.o)
-                0x0010618c                vramMemAlignAt
+                0x001061fc      0x248 C:/devkitPro/libctru/lib\libctru.a(vram.o)
+                0x001061fc                vramMemAlignAt
  .text.vramAlloc
-                0x001063d4        0xc C:/devkitPro/libctru/lib\libctru.a(vram.o)
-                0x001063d4                vramAlloc
+                0x00106444        0xc C:/devkitPro/libctru/lib\libctru.a(vram.o)
+                0x00106444                vramAlloc
  .text.vramFree
-                0x001063e0       0x94 C:/devkitPro/libctru/lib\libctru.a(vram.o)
-                0x001063e0                vramFree
+                0x00106450       0x94 C:/devkitPro/libctru/lib\libctru.a(vram.o)
+                0x00106450                vramFree
  .text.envGetHandle
-                0x00106474       0x8c C:/devkitPro/libctru/lib\libctru.a(env.o)
-                0x00106474                envGetHandle
+                0x001064e4       0x8c C:/devkitPro/libctru/lib\libctru.a(env.o)
+                0x001064e4                envGetHandle
  .text.envDestroyHandles
-                0x00106500       0x50 C:/devkitPro/libctru/lib\libctru.a(env.o)
-                0x00106500                envDestroyHandles
+                0x00106570       0x50 C:/devkitPro/libctru/lib\libctru.a(env.o)
+                0x00106570                envDestroyHandles
  .text.__ctru_speedup_config
-                0x00106550       0x34 C:/devkitPro/libctru/lib\libctru.a(os.o)
-                0x00106550                __ctru_speedup_config
- .text.srvInit  0x00106584      0x164 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x00106584                srvInit
- .text.srvExit  0x001066e8       0x64 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x001066e8                srvExit
+                0x001065c0       0x34 C:/devkitPro/libctru/lib\libctru.a(os.o)
+                0x001065c0                __ctru_speedup_config
+ .text.srvInit  0x001065f4      0x164 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x001065f4                srvInit
+ .text.srvExit  0x00106758       0x64 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x00106758                srvExit
  .text.srvEnableNotification
-                0x0010674c       0x60 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x0010674c                srvEnableNotification
+                0x001067bc       0x60 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x001067bc                srvEnableNotification
  .text.srvGetServiceHandleDirect
-                0x001067ac       0xa0 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x001067ac                srvGetServiceHandleDirect
+                0x0010681c       0xa0 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x0010681c                srvGetServiceHandleDirect
  .text.srvGetServiceHandle
-                0x0010684c       0x48 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x0010684c                srvGetServiceHandle
+                0x001068bc       0x48 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x001068bc                srvGetServiceHandle
  .text.srvSubscribe
-                0x00106894       0x34 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x00106894                srvSubscribe
+                0x00106904       0x34 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x00106904                srvSubscribe
  .text.srvReceiveNotification
-                0x001068c8       0x60 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x001068c8                srvReceiveNotification
+                0x00106938       0x60 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x00106938                srvReceiveNotification
  .text.srvPublishToSubscriber
-                0x00106928       0x38 C:/devkitPro/libctru/lib\libctru.a(srv.o)
-                0x00106928                srvPublishToSubscriber
+                0x00106998       0x38 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x00106998                srvPublishToSubscriber
  .text.__sync_init
-                0x00106960        0xc C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106960                __sync_init
+                0x001069d0        0xc C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x001069d0                __sync_init
  .text.__sync_fini
-                0x0010696c       0x18 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x0010696c                __sync_fini
+                0x001069dc       0x18 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x001069dc                __sync_fini
  .text.syncArbitrateAddress
-                0x00106984       0x28 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106984                syncArbitrateAddress
+                0x001069f4       0x28 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x001069f4                syncArbitrateAddress
  .text.LightLock_Lock
-                0x001069ac       0xac C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x001069ac                LightLock_Lock
+                0x00106a1c       0xac C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106a1c                LightLock_Lock
  .text.LightLock_Unlock
-                0x00106a58       0x40 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106a58                LightLock_Unlock
+                0x00106ac8       0x40 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106ac8                LightLock_Unlock
  .text.RecursiveLock_Lock
-                0x00106a98       0x54 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106a98                RecursiveLock_Lock
+                0x00106b08       0x54 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106b08                RecursiveLock_Lock
  .text.RecursiveLock_Unlock
-                0x00106aec       0x54 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106aec                RecursiveLock_Unlock
+                0x00106b5c       0x54 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106b5c                RecursiveLock_Unlock
  .text.LightEvent_Init
-                0x00106b40       0x44 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106b40                LightEvent_Init
+                0x00106bb0       0x44 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106bb0                LightEvent_Init
  .text.LightEvent_Clear
-                0x00106b84       0xb8 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106b84                LightEvent_Clear
+                0x00106bf4       0xb8 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106bf4                LightEvent_Clear
  .text.LightEvent_Signal
-                0x00106c3c       0xdc C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106c3c                LightEvent_Signal
+                0x00106cac       0xdc C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106cac                LightEvent_Signal
  .text.LightEvent_TryWait
-                0x00106d18       0x50 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106d18                LightEvent_TryWait
+                0x00106d88       0x50 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106d88                LightEvent_TryWait
  .text.LightEvent_Wait
-                0x00106d68       0xac C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
-                0x00106d68                LightEvent_Wait
+                0x00106dd8       0xac C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00106dd8                LightEvent_Wait
  .text.threadCreate
-                0x00106e14      0x1fc C:/devkitPro/libctru/lib\libctru.a(thread.o)
-                0x00106e14                threadCreate
+                0x00106e84      0x1fc C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x00106e84                threadCreate
  .text.threadFree
-                0x00107010       0x38 C:/devkitPro/libctru/lib\libctru.a(thread.o)
-                0x00107010                threadFree
+                0x00107080       0x38 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x00107080                threadFree
  .text.threadJoin
-                0x00107048       0x24 C:/devkitPro/libctru/lib\libctru.a(thread.o)
-                0x00107048                threadJoin
+                0x001070b8       0x24 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x001070b8                threadJoin
  .text.threadGetCurrent
-                0x0010706c       0x30 C:/devkitPro/libctru/lib\libctru.a(thread.o)
-                0x0010706c                threadGetCurrent
+                0x001070dc       0x30 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x001070dc                threadGetCurrent
  .text.threadExit
-                0x0010709c       0x40 C:/devkitPro/libctru/lib\libctru.a(thread.o)
-                0x0010709c                threadExit
+                0x0010710c       0x40 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x0010710c                threadExit
  .text._thread_begin
-                0x001070dc       0x20 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x0010714c       0x20 C:/devkitPro/libctru/lib\libctru.a(thread.o)
  .text.mappableFindAddressWithin
-                0x001070fc       0x90 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+                0x0010716c       0x90 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
  .text.mappableInit
-                0x0010718c       0x28 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
-                0x0010718c                mappableInit
+                0x001071fc       0x28 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+                0x001071fc                mappableInit
  .text.mappableAlloc
-                0x001071b4       0x7c C:/devkitPro/libctru/lib\libctru.a(mappable.o)
-                0x001071b4                mappableAlloc
+                0x00107224       0x7c C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+                0x00107224                mappableAlloc
  .text.mappableFree
-                0x00107230        0x4 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
-                0x00107230                mappableFree
+                0x001072a0        0x4 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+                0x001072a0                mappableFree
  .text.ptmSysmInit
-                0x00107234       0x78 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
-                0x00107234                ptmSysmInit
+                0x001072a4       0x78 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+                0x001072a4                ptmSysmInit
  .text.ptmSysmExit
-                0x001072ac       0x3c C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
-                0x001072ac                ptmSysmExit
+                0x0010731c       0x3c C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+                0x0010731c                ptmSysmExit
  .text.PTMSYSM_ConfigureNew3DSCPU
-                0x001072e8       0x34 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
-                0x001072e8                PTMSYSM_ConfigureNew3DSCPU
+                0x00107358       0x34 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+                0x00107358                PTMSYSM_ConfigureNew3DSCPU
  .text.srvPmGetSessionHandle
-                0x0010731c        0xc C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
-                0x0010731c                srvPmGetSessionHandle
+                0x0010738c        0xc C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
+                0x0010738c                srvPmGetSessionHandle
  .text.rbtree_find
-                0x00107328       0x74 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
-                0x00107328                rbtree_find
+                0x00107398       0x74 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
+                0x00107398                rbtree_find
  .text.rbtree_init
-                0x0010739c       0x10 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
-                0x0010739c                rbtree_init
+                0x0010740c       0x10 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
+                0x0010740c                rbtree_init
  .text.do_insert
-                0x001073ac      0x198 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
+                0x0010741c      0x198 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
  .text.rbtree_insert
-                0x00107544        0x8 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
-                0x00107544                rbtree_insert
+                0x001075b4        0x8 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
+                0x001075b4                rbtree_insert
  .text.rbtree_remove
-                0x0010754c      0x310 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
-                0x0010754c                rbtree_remove
+                0x001075bc      0x310 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
+                0x001075bc                rbtree_remove
  .text.rbtree_rotate
-                0x0010785c       0x90 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
-                0x0010785c                rbtree_rotate
- *fill*         0x001078ec        0x4 
+                0x001078cc       0x90 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
+                0x001078cc                rbtree_rotate
+ *fill*         0x0010795c        0x4 
  .text.__system_allocateHeaps
-                0x001078f0      0x1e8 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
-                0x001078f0                __system_allocateHeaps
+                0x00107960      0x1e8 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
+                0x00107960                __system_allocateHeaps
  .text.__appExit
-                0x00107ad8       0x30 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
-                0x00107ad8                __appExit
+                0x00107b48       0x30 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
+                0x00107b48                __appExit
  .text.__appInit
-                0x00107b08       0x30 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
-                0x00107b08                __appInit
+                0x00107b78       0x30 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
+                0x00107b78                __appInit
  .text.__libctru_exit
-                0x00107b38       0x90 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
-                0x00107b38                __libctru_exit
+                0x00107ba8       0x90 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
+                0x00107ba8                __libctru_exit
  .text.error_cmp
-                0x00107bc8       0x24 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00107c38       0x24 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_translate_error
-                0x00107bec       0x50 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00107c5c       0x50 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_seek
-                0x00107c3c       0xc0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00107cac       0xc0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text._archiveInit.part.0
-                0x00107cfc       0x78 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00107d6c       0x78 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archiveFindDevice.part.0
-                0x00107d74      0x110 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00107de4      0x110 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_utf16path
-                0x00107e84      0x298 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00107ef4      0x298 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text._archiveUnmountDeviceStruct.part.0
-                0x0010811c       0x98 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010818c       0x98 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text._archiveMountDevice
-                0x001081b4      0x178 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108224      0x178 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_diropen
-                0x0010832c       0xf8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010839c       0xf8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_fstat
-                0x00108424       0xac C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108494       0xac C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_fsync
-                0x001084d0       0x74 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108540       0x74 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_close
-                0x00108544       0x74 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x001085b4       0x74 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_dirclose
-                0x001085b8       0x78 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108628       0x78 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.sdmc_statvfs
-                0x00108630       0xec C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x001086a0       0xec C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_chdir
-                0x0010871c       0xf8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010878c       0xf8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_ftruncate
-                0x00108814       0x8c C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108884       0x8c C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_read
-                0x001088a0       0xbc C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108910       0xbc C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_unlink
-                0x0010895c       0xa8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x001089cc       0xa8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_rmdir
-                0x00108a04       0xc0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108a74       0xc0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_mkdir
-                0x00108ac4       0xd8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108b34       0xd8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_stat
-                0x00108b9c      0x1a0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108c0c      0x1a0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_dirnext
-                0x00108d3c      0x164 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00108dac      0x164 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_write
-                0x00108ea0      0x13c C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
- *fill*         0x00108fdc        0x4 
+                0x00108f10      0x13c C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+ *fill*         0x0010904c        0x4 
  .text.archive_open
-                0x00108fe0      0x254 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00109050      0x254 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archive_rename
-                0x00109234      0x270 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x001092a4      0x270 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .text.archiveMountSdmc
-                0x001094a4      0x1c8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
-                0x001094a4                archiveMountSdmc
+                0x00109514      0x1c8 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00109514                archiveMountSdmc
  .text.archiveUnmountAll
-                0x0010966c       0x54 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
-                0x0010966c                archiveUnmountAll
- .text.fsInit   0x001096c0      0x104 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x001096c0                fsInit
- .text.fsExit   0x001097c4       0x3c C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x001097c4                fsExit
+                0x001096dc       0x54 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x001096dc                archiveUnmountAll
+ .text.fsInit   0x00109730      0x104 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109730                fsInit
+ .text.fsExit   0x00109834       0x3c C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109834                fsExit
  .text.fsExemptFromSession
-                0x00109800       0x68 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109800                fsExemptFromSession
+                0x00109870       0x68 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109870                fsExemptFromSession
  .text.fsUnexemptFromSession
-                0x00109868       0x50 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109868                fsUnexemptFromSession
+                0x001098d8       0x50 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x001098d8                fsUnexemptFromSession
  .text.FSUSER_OpenFile
-                0x001098b8       0xcc C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x001098b8                FSUSER_OpenFile
+                0x00109928       0xcc C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109928                FSUSER_OpenFile
  .text.FSUSER_DeleteFile
-                0x00109984       0xb8 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109984                FSUSER_DeleteFile
+                0x001099f4       0xb8 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x001099f4                FSUSER_DeleteFile
  .text.FSUSER_RenameFile
-                0x00109a3c       0xf4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109a3c                FSUSER_RenameFile
+                0x00109aac       0xf4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109aac                FSUSER_RenameFile
  .text.FSUSER_DeleteDirectory
-                0x00109b30       0xb8 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109b30                FSUSER_DeleteDirectory
+                0x00109ba0       0xb8 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109ba0                FSUSER_DeleteDirectory
  .text.FSUSER_CreateFile
-                0x00109be8       0xd0 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109be8                FSUSER_CreateFile
+                0x00109c58       0xd0 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109c58                FSUSER_CreateFile
  .text.FSUSER_CreateDirectory
-                0x00109cb8       0xc0 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109cb8                FSUSER_CreateDirectory
+                0x00109d28       0xc0 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109d28                FSUSER_CreateDirectory
  .text.FSUSER_RenameDirectory
-                0x00109d78       0xf4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109d78                FSUSER_RenameDirectory
+                0x00109de8       0xf4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109de8                FSUSER_RenameDirectory
  .text.FSUSER_OpenDirectory
-                0x00109e6c       0xb4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109e6c                FSUSER_OpenDirectory
+                0x00109edc       0xb4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109edc                FSUSER_OpenDirectory
  .text.FSUSER_OpenArchive
-                0x00109f20       0x90 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109f20                FSUSER_OpenArchive
+                0x00109f90       0x90 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00109f90                FSUSER_OpenArchive
  .text.FSUSER_CloseArchive
-                0x00109fb0       0x8c C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x00109fb0                FSUSER_CloseArchive
+                0x0010a020       0x8c C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a020                FSUSER_CloseArchive
  .text.FSUSER_GetSdmcArchiveResource
-                0x0010a03c       0x74 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a03c                FSUSER_GetSdmcArchiveResource
+                0x0010a0ac       0x74 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a0ac                FSUSER_GetSdmcArchiveResource
  .text.FSUSER_IsSdmcWritable
-                0x0010a0b0       0x64 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a0b0                FSUSER_IsSdmcWritable
+                0x0010a120       0x64 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a120                FSUSER_IsSdmcWritable
  .text.FSFILE_Read
-                0x0010a114       0x64 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a114                FSFILE_Read
+                0x0010a184       0x64 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a184                FSFILE_Read
  .text.FSFILE_Write
-                0x0010a178       0x6c C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a178                FSFILE_Write
+                0x0010a1e8       0x6c C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a1e8                FSFILE_Write
  .text.FSFILE_GetSize
-                0x0010a1e4       0x44 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a1e4                FSFILE_GetSize
+                0x0010a254       0x44 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a254                FSFILE_GetSize
  .text.FSFILE_SetSize
-                0x0010a228       0x28 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a228                FSFILE_SetSize
+                0x0010a298       0x28 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a298                FSFILE_SetSize
  .text.FSFILE_Close
-                0x0010a250       0x3c C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a250                FSFILE_Close
+                0x0010a2c0       0x3c C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a2c0                FSFILE_Close
  .text.FSFILE_Flush
-                0x0010a28c       0x24 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a28c                FSFILE_Flush
+                0x0010a2fc       0x24 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a2fc                FSFILE_Flush
  .text.FSDIR_Read
-                0x0010a2b0       0x60 C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a2b0                FSDIR_Read
+                0x0010a320       0x60 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a320                FSDIR_Read
  .text.FSDIR_Close
-                0x0010a310       0x3c C:/devkitPro/libctru/lib\libctru.a(fs.o)
-                0x0010a310                FSDIR_Close
+                0x0010a380       0x3c C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010a380                FSDIR_Close
  .text.rbtree_node_next
-                0x0010a34c       0x60 C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
-                0x0010a34c                rbtree_node_next
+                0x0010a3bc       0x60 C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
+                0x0010a3bc                rbtree_node_next
  .text.decode_utf8
-                0x0010a3ac      0x140 C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
-                0x0010a3ac                decode_utf8
+                0x0010a41c      0x140 C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
+                0x0010a41c                decode_utf8
  .text.utf16_to_utf8
-                0x0010a4ec       0xe8 C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
-                0x0010a4ec                utf16_to_utf8
+                0x0010a55c       0xe8 C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
+                0x0010a55c                utf16_to_utf8
  .text.utf8_to_utf16
-                0x0010a5d4       0xc0 C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
-                0x0010a5d4                utf8_to_utf16
+                0x0010a644       0xc0 C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
+                0x0010a644                utf8_to_utf16
  .text.__aeabi_read_tp
-                0x0010a694        0xc C:/devkitPro/libctru/lib\libctru.a(readtp.o)
-                0x0010a694                __aeabi_read_tp
+                0x0010a704        0xc C:/devkitPro/libctru/lib\libctru.a(readtp.o)
+                0x0010a704                __aeabi_read_tp
  .text.decode_utf16
-                0x0010a6a0       0x54 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
-                0x0010a6a0                decode_utf16
+                0x0010a710       0x54 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
+                0x0010a710                decode_utf16
  .text.encode_utf16
-                0x0010a6f4       0x54 C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
-                0x0010a6f4                encode_utf16
+                0x0010a764       0x54 C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
+                0x0010a764                encode_utf16
  .text.encode_utf8
-                0x0010a748       0xe0 C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
-                0x0010a748                encode_utf8
- .text.strncat  0x0010a828       0xe4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strncat.o)
-                0x0010a828                strncat
- .text.memcpy   0x0010a90c      0x128 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memcpy-stub.o)
-                0x0010a90c                memcpy
- .text.strlen   0x0010aa34       0x8c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strlen.o)
-                0x0010aa34                strlen
- .text.bsearch  0x0010aac0       0x78 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-bsearch.o)
-                0x0010aac0                bsearch
+                0x0010a7b8       0xe0 C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
+                0x0010a7b8                encode_utf8
+ .text.strncat  0x0010a898       0xe4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strncat.o)
+                0x0010a898                strncat
+ .text.memcpy   0x0010a97c      0x128 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memcpy-stub.o)
+                0x0010a97c                memcpy
+ .text.strlen   0x0010aaa4       0x8c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strlen.o)
+                0x0010aaa4                strlen
+ .text.bsearch  0x0010ab30       0x78 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-bsearch.o)
+                0x0010ab30                bsearch
  .text.memalign
-                0x0010ab38       0x28 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malign.o)
-                0x0010ab38                memalign
+                0x0010aba8       0x28 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malign.o)
+                0x0010aba8                memalign
  .text._strtoul_l.isra.0
-                0x0010ab60      0x1ec C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strtoul.o)
- .text.strtoul  0x0010ad4c       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strtoul.o)
-                0x0010ad4c                strtoul
+                0x0010abd0      0x1ec C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strtoul.o)
+ .text.strtoul  0x0010adbc       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strtoul.o)
+                0x0010adbc                strtoul
  .text._memalign_r
-                0x0010ad88      0x16c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malignr.o)
-                0x0010ad88                _memalign_r
- .text.__errno  0x0010aef4        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-errno.o)
-                0x0010aef4                __errno
- .text.memset   0x0010af00       0xe4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memset.o)
-                0x0010af00                memset
+                0x0010adf8      0x16c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malignr.o)
+                0x0010adf8                _memalign_r
+ .text.__errno  0x0010af64        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-errno.o)
+                0x0010af64                __errno
+ .text.memset   0x0010af70       0xe4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memset.o)
+                0x0010af70                memset
  .text.__sflush_r
-                0x0010afe4      0x22c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fflush.o)
-                0x0010afe4                __sflush_r
+                0x0010b054      0x22c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fflush.o)
+                0x0010b054                __sflush_r
  .text._fflush_r
-                0x0010b210       0xc4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fflush.o)
-                0x0010b210                _fflush_r
+                0x0010b280       0xc4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fflush.o)
+                0x0010b280                _fflush_r
  .text._malloc_r
-                0x0010b2d4      0x82c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-mallocr.o)
-                0x0010b2d4                _malloc_r
+                0x0010b344      0x82c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-mallocr.o)
+                0x0010b344                _malloc_r
  .text._malloc_trim_r
-                0x0010bb00      0x114 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-freer.o)
-                0x0010bb00                _malloc_trim_r
- .text._free_r  0x0010bc14      0x314 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-freer.o)
-                0x0010bc14                _free_r
- .text.setvbuf  0x0010bf28      0x294 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-setvbuf.o)
-                0x0010bf28                setvbuf
+                0x0010bb70      0x114 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-freer.o)
+                0x0010bb70                _malloc_trim_r
+ .text._free_r  0x0010bc84      0x314 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-freer.o)
+                0x0010bc84                _free_r
+ .text.setvbuf  0x0010bf98      0x294 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-setvbuf.o)
+                0x0010bf98                setvbuf
  .text.stdio_exit_handler
-                0x0010c1bc       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
+                0x0010c22c       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
  .text.cleanup_stdio
-                0x0010c1d8       0x5c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
+                0x0010c248       0x5c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
  .text.global_stdio_init.part.0
-                0x0010c234      0x154 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
- .text.__sinit  0x0010c388       0x5c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
-                0x0010c388                __sinit
+                0x0010c2a4      0x154 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
+ .text.__sinit  0x0010c3f8       0x5c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
+                0x0010c3f8                __sinit
  .text.__sfp_lock_acquire
-                0x0010c3e4        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
-                0x0010c3e4                __sfp_lock_acquire
+                0x0010c454        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
+                0x0010c454                __sfp_lock_acquire
  .text.__sfp_lock_release
-                0x0010c3f0        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
-                0x0010c3f0                __sfp_lock_release
+                0x0010c460        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-findfp.o)
+                0x0010c460                __sfp_lock_release
  .text.__libc_init_array
-                0x0010c3fc       0x84 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-init.o)
-                0x0010c3fc                __libc_init_array
- .text.strncpy  0x0010c480       0xd4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strncpy.o)
-                0x0010c480                strncpy
- .text.malloc   0x0010c554       0x40 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malloc.o)
-                0x0010c554                malloc
- .text.free     0x0010c594       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malloc.o)
-                0x0010c594                free
- .text._puts_r  0x0010c5b4       0xe0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-puts.o)
-                0x0010c5b4                _puts_r
- .text.puts     0x0010c694       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-puts.o)
-                0x0010c694                puts
- .text.__sread  0x0010c6b4       0x44 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
-                0x0010c6b4                __sread
+                0x0010c46c       0x84 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-init.o)
+                0x0010c46c                __libc_init_array
+ .text.strncpy  0x0010c4f0       0xd4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strncpy.o)
+                0x0010c4f0                strncpy
+ .text.malloc   0x0010c5c4       0x40 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malloc.o)
+                0x0010c5c4                malloc
+ .text.free     0x0010c604       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-malloc.o)
+                0x0010c604                free
+ .text._puts_r  0x0010c624       0xe0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-puts.o)
+                0x0010c624                _puts_r
+ .text.puts     0x0010c704       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-puts.o)
+                0x0010c704                puts
+ .text.__sread  0x0010c724       0x44 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
+                0x0010c724                __sread
  .text.__swrite
-                0x0010c6f8       0x68 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
-                0x0010c6f8                __swrite
- .text.__sseek  0x0010c760       0x40 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
-                0x0010c760                __sseek
+                0x0010c768       0x68 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
+                0x0010c768                __swrite
+ .text.__sseek  0x0010c7d0       0x40 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
+                0x0010c7d0                __sseek
  .text.__sclose
-                0x0010c7a0        0x8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
-                0x0010c7a0                __sclose
+                0x0010c810        0x8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-stdio.o)
+                0x0010c810                __sclose
  .text.__malloc_lock
-                0x0010c7a8        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-mlock.o)
-                0x0010c7a8                __malloc_lock
+                0x0010c818        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-mlock.o)
+                0x0010c818                __malloc_lock
  .text.__malloc_unlock
-                0x0010c7b4        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-mlock.o)
-                0x0010c7b4                __malloc_unlock
+                0x0010c824        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-mlock.o)
+                0x0010c824                __malloc_unlock
  .text._fclose_r
-                0x0010c7c0      0x148 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fclose.o)
-                0x0010c7c0                _fclose_r
+                0x0010c830      0x148 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fclose.o)
+                0x0010c830                _fclose_r
  .text.__call_exitprocs
-                0x0010c908        0x4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-exit.o)
-                0x0010c908                __call_exitprocs
- .text.exit     0x0010c90c       0x30 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-exit.o)
-                0x0010c90c                exit
+                0x0010c978        0x4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-exit.o)
+                0x0010c978                __call_exitprocs
+ .text.exit     0x0010c97c       0x30 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-exit.o)
+                0x0010c97c                exit
  .text.__libc_fini_array
-                0x0010c93c       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fini.o)
-                0x0010c93c                __libc_fini_array
- .text.strnlen  0x0010c978       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strnlen.o)
-                0x0010c978                strnlen
- .text.strncmp  0x0010c9b4       0xd8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strncmp.o)
-                0x0010c9b4                strncmp
+                0x0010c9ac       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fini.o)
+                0x0010c9ac                __libc_fini_array
+ .text.strnlen  0x0010c9e8       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strnlen.o)
+                0x0010c9e8                strnlen
+ .text.strncmp  0x0010ca24       0xd8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strncmp.o)
+                0x0010ca24                strncmp
  .text._fwalk_sglue
-                0x0010ca8c       0x70 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fwalk.o)
-                0x0010ca8c                _fwalk_sglue
+                0x0010cafc       0x70 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fwalk.o)
+                0x0010cafc                _fwalk_sglue
  .text.__sfvwrite_r
-                0x0010cafc      0x4a4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fvwrite.o)
-                0x0010cafc                __sfvwrite_r
+                0x0010cb6c      0x4a4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-fvwrite.o)
+                0x0010cb6c                __sfvwrite_r
  .text.__smakebuf_r
-                0x0010cfa0      0x164 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-makebuf.o)
-                0x0010cfa0                __smakebuf_r
+                0x0010d010      0x164 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-makebuf.o)
+                0x0010d010                __smakebuf_r
  .text.__swhatbuf_r
-                0x0010d104       0x90 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-makebuf.o)
-                0x0010d104                __swhatbuf_r
- .text.memchr   0x0010d194       0xe8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memchr-stub.o)
-                0x0010d194                memchr
+                0x0010d174       0x90 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-makebuf.o)
+                0x0010d174                __swhatbuf_r
+ .text.memchr   0x0010d204       0xe8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memchr-stub.o)
+                0x0010d204                memchr
  .text.__swsetup_r
-                0x0010d27c      0x140 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-wsetup.o)
-                0x0010d27c                __swsetup_r
- .text.memmove  0x0010d3bc      0x1a8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memmove.o)
-                0x0010d3bc                memmove
+                0x0010d2ec      0x140 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-wsetup.o)
+                0x0010d2ec                __swsetup_r
+ .text.memmove  0x0010d42c      0x1a8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-memmove.o)
+                0x0010d42c                memmove
  .text._realloc_r
-                0x0010d564      0x4f0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-reallocr.o)
-                0x0010d564                _realloc_r
- .text._exit    0x0010da54       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-_exit.o)
-                0x0010da54                _exit
- .text.chdir    0x0010da74      0x140 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-chdir.o)
-                0x0010da74                chdir
+                0x0010d5d4      0x4f0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-reallocr.o)
+                0x0010d5d4                _realloc_r
+ .text._exit    0x0010dac4       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-_exit.o)
+                0x0010dac4                _exit
+ .text.chdir    0x0010dae4      0x140 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-chdir.o)
+                0x0010dae4                chdir
  .text._concatenate_path
-                0x0010dbb4      0x1c8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-concatenate.o)
-                0x0010dbb4                _concatenate_path
+                0x0010dc24      0x1c8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-concatenate.o)
+                0x0010dc24                _concatenate_path
  .text._fstat_r
-                0x0010dd7c       0x9c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-fstat.o)
-                0x0010dd7c                _fstat_r
+                0x0010ddec       0x9c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-fstat.o)
+                0x0010ddec                _fstat_r
  .text.__getreent
-                0x0010de18       0x2c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-getreent.o)
-                0x0010de18                __getreent
+                0x0010de88       0x2c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-getreent.o)
+                0x0010de88                __getreent
  .text.__get_handle
-                0x0010de44       0x58 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-handle_manager.o)
-                0x0010de44                __get_handle
+                0x0010deb4       0x58 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-handle_manager.o)
+                0x0010deb4                __get_handle
  .text._close_r
-                0x0010de9c      0x110 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-handle_manager.o)
-                0x0010de9c                _close_r
+                0x0010df0c      0x110 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-handle_manager.o)
+                0x0010df0c                _close_r
  .text.null_write
-                0x0010dfac        0x8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010e01c        0x8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
  .text.setDefaultDevice
-                0x0010dfb4       0x18 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
-                0x0010dfb4                setDefaultDevice
+                0x0010e024       0x18 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010e024                setDefaultDevice
  .text.FindDevice
-                0x0010dfcc       0x98 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
-                0x0010dfcc                FindDevice
+                0x0010e03c       0x98 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010e03c                FindDevice
  .text.RemoveDevice
-                0x0010e064       0x24 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
-                0x0010e064                RemoveDevice
+                0x0010e0d4       0x24 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010e0d4                RemoveDevice
  .text.AddDevice
-                0x0010e088       0x88 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
-                0x0010e088                AddDevice
+                0x0010e0f8       0x88 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010e0f8                AddDevice
  .text.GetDeviceOpTab
-                0x0010e110       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
-                0x0010e110                GetDeviceOpTab
+                0x0010e180       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010e180                GetDeviceOpTab
  .text._isatty_r
-                0x0010e130        0x8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-isatty.o)
-                0x0010e130                _isatty_r
+                0x0010e1a0        0x8 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-isatty.o)
+                0x0010e1a0                _isatty_r
  .text._lseek_r
-                0x0010e138       0x94 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-lseek.o)
-                0x0010e138                _lseek_r
- .text._read_r  0x0010e1cc       0x94 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-read.o)
-                0x0010e1cc                _read_r
- .text._sbrk_r  0x0010e260       0x78 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-sbrk.o)
-                0x0010e260                _sbrk_r
+                0x0010e1a8       0x94 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-lseek.o)
+                0x0010e1a8                _lseek_r
+ .text._read_r  0x0010e23c       0x94 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-read.o)
+                0x0010e23c                _read_r
+ .text._sbrk_r  0x0010e2d0       0x78 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-sbrk.o)
+                0x0010e2d0                _sbrk_r
  .text.__libc_lock_acquire
-                0x0010e2d8       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
-                0x0010e2d8                __libc_lock_acquire
+                0x0010e348       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
+                0x0010e348                __libc_lock_acquire
  .text.__libc_lock_release
-                0x0010e2f4       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
-                0x0010e2f4                __libc_lock_release
+                0x0010e364       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
+                0x0010e364                __libc_lock_release
  .text.__libc_lock_acquire_recursive
-                0x0010e310       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
-                0x0010e310                __libc_lock_acquire_recursive
+                0x0010e380       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
+                0x0010e380                __libc_lock_acquire_recursive
  .text.__libc_lock_release_recursive
-                0x0010e32c       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
-                0x0010e32c                __libc_lock_release_recursive
+                0x0010e39c       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-syscall_support.o)
+                0x0010e39c                __libc_lock_release_recursive
  .text._write_r
-                0x0010e348       0x94 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-write.o)
-                0x0010e348                _write_r
- .text.strchr   0x0010e3dc      0x140 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strchr.o)
-                0x0010e3dc                strchr
- .text.strrchr  0x0010e51c       0x48 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strrchr.o)
-                0x0010e51c                strrchr
+                0x0010e3b8       0x94 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-write.o)
+                0x0010e3b8                _write_r
+ .text.strchr   0x0010e44c      0x140 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strchr.o)
+                0x0010e44c                strchr
+ .text.strrchr  0x0010e58c       0x48 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-strrchr.o)
+                0x0010e58c                strrchr
  *(.glue_7)
- .glue_7        0x0010e564        0x0 linker stubs
+ .glue_7        0x0010e5d4        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x0010e564        0x0 linker stubs
+ .glue_7t       0x0010e5d4        0x0 linker stubs
  *(.stub)
  *(.gnu.warning)
  *(.gnu.linkonce.t*)
-                0x0010e564                        . = ALIGN (0x4)
+                0x0010e5d4                        . = ALIGN (0x4)
  *(.fini)
- .fini          0x0010e564        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crti.o
-                0x0010e564                _fini
- .fini          0x0010e570        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crtn.o
-                0x0010e57c                        . = ALIGN (0x4)
+ .fini          0x0010e5d4        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crti.o
+                0x0010e5d4                _fini
+ .fini          0x0010e5e0        0xc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crtn.o
+                0x0010e5ec                        . = ALIGN (0x4)
 
-.vfp11_veneer   0x0010e57c        0x0
- .vfp11_veneer  0x0010e57c        0x0 linker stubs
+.vfp11_veneer   0x0010e5ec        0x0
+ .vfp11_veneer  0x0010e5ec        0x0 linker stubs
 
-.v4_bx          0x0010e57c        0x0
- .v4_bx         0x0010e57c        0x0 linker stubs
+.v4_bx          0x0010e5ec        0x0
+ .v4_bx         0x0010e5ec        0x0 linker stubs
 
-.iplt           0x0010e57c        0x0
- .iplt          0x0010e57c        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu/3dsx_crt0.o
+.iplt           0x0010e5ec        0x0
+ .iplt          0x0010e5ec        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu/3dsx_crt0.o
                 0x0010f000                        . = ALIGN (0x1000)
 
-.rodata         0x0010f000      0xe58
+.rodata         0x0010f000      0xe94
  *(.rodata)
  .rodata        0x0010f000        0xc C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  *(.roda)
  *(.rodata.*)
  .rodata.str1.4
-                0x0010f00c       0xc2 main.o
-                                 0x21 (size before relaxing)
+                0x0010f00c       0xfe main.o
+                                 0x60 (size before relaxing)
  .rodata.consolePrintChar
-                0x0010f0ce        0x6 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x0010f10a        0x6 C:/devkitPro/libctru/lib\libctru.a(console.o)
  .rodata.con_write
-                0x0010f0d4      0x23c C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x0010f110      0x23c C:/devkitPro/libctru/lib\libctru.a(console.o)
  .rodata.str1.4
-                0x0010f310        0x0 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x0010f34c        0x0 C:/devkitPro/libctru/lib\libctru.a(console.o)
                                  0x10 (size before relaxing)
  .rodata.dotab_stdout
-                0x0010f310       0x80 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x0010f34c       0x80 C:/devkitPro/libctru/lib\libctru.a(console.o)
  .rodata.grayScale
-                0x0010f390       0x18 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x0010f3cc       0x18 C:/devkitPro/libctru/lib\libctru.a(console.o)
  .rodata.colorCube
-                0x0010f3a8        0x6 C:/devkitPro/libctru/lib\libctru.a(console.o)
- *fill*         0x0010f3ae        0x2 
+                0x0010f3e4        0x6 C:/devkitPro/libctru/lib\libctru.a(console.o)
+ *fill*         0x0010f3ea        0x2 
  .rodata.colorTable
-                0x0010f3b0       0x30 C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x0010f3ec       0x30 C:/devkitPro/libctru/lib\libctru.a(console.o)
  .rodata.aptEventHandler
-                0x0010f3e0        0xb C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010f41c        0xb C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .rodata.aptWaitForWakeUp.isra.0
-                0x0010f3eb       0x11 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010f427       0x11 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .rodata.morton_y.2
-                0x0010f3fc        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010f438        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .rodata.morton_x.3
-                0x0010f404        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010f440        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .rodata.s_sleepWakeEvents.4
-                0x0010f40c        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010f448        0x8 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .rodata.str1.4
-                0x0010f414        0x0 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010f450        0x0 C:/devkitPro/libctru/lib\libctru.a(apt.o)
                                  0x16 (size before relaxing)
  .rodata.serviceNameTable.5
-                0x0010f414        0xc C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x0010f450        0xc C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .rodata.gspInit.str1.4
-                0x0010f420        0x0 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x0010f45c        0x0 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
                                   0x9 (size before relaxing)
  .rodata.hidInit.str1.4
-                0x0010f420        0x0 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x0010f45c        0x0 C:/devkitPro/libctru/lib\libctru.a(hid.o)
                                  0x15 (size before relaxing)
  .rodata.irrstInit.str1.4
-                0x0010f420        0x0 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+                0x0010f45c        0x0 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
                                   0x7 (size before relaxing)
  .rodata.__system_initArgv.str1.4
-                0x0010f420        0x0 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
+                0x0010f45c        0x0 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
                                   0xa (size before relaxing)
  .rodata.default_font_bin
-                0x0010f420      0x800 C:/devkitPro/libctru/lib\libctru.a(default_font.bin.o)
-                0x0010f420                default_font_bin
-                0x0010fc20                default_font_bin_end
+                0x0010f45c      0x800 C:/devkitPro/libctru/lib\libctru.a(default_font.bin.o)
+                0x0010f45c                default_font_bin
+                0x0010fc5c                default_font_bin_end
  .rodata.srvInit.str1.4
-                0x0010fc20        0x0 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x0010fc5c        0x0 C:/devkitPro/libctru/lib\libctru.a(srv.o)
                                   0x5 (size before relaxing)
  .rodata.ptmSysmInit.str1.4
-                0x0010fc20        0x0 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+                0x0010fc5c        0x0 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
                                   0x9 (size before relaxing)
  .rodata.archive_utf16path.str1.4
-                0x0010fc20        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010fc5c        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
                                   0x2 (size before relaxing)
  .rodata._archiveUnmountDeviceStruct.part.0.str1.4
-                0x0010fc20        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010fc5c        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
                                   0x2 (size before relaxing)
  .rodata._archiveMountDevice.str1.4
-                0x0010fc20        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010fc5c        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
                                   0xc (size before relaxing)
  .rodata.archiveMountSdmc.str1.4
-                0x0010fc20        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010fc5c        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
                                   0x5 (size before relaxing)
  .rodata.error_table
-                0x0010fc20       0x30 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010fc5c       0x30 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .rodata.str1.4
-                0x0010fc50        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010fc8c        0x0 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
                                   0x8 (size before relaxing)
  .rodata.archive_devoptab
-                0x0010fc50       0x80 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0010fc8c       0x80 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .rodata.fsInit.str1.4
-                0x0010fcd0        0x0 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0010fd0c        0x0 C:/devkitPro/libctru/lib\libctru.a(fs.o)
                                   0x8 (size before relaxing)
  .rodata._puts_r.str1.4
-                0x0010fcd0        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-puts.o)
+                0x0010fd0c        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-puts.o)
                                   0x2 (size before relaxing)
  .rodata._ctype_
-                0x0010fcd0      0x101 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-ctype_.o)
-                0x0010fcd0                _ctype_
+                0x0010fd0c      0x101 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libg.a(libc_a-ctype_.o)
+                0x0010fd0c                _ctype_
  .rodata.str1.4
-                0x0010fdd1        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010fe0d        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
                                   0x8 (size before relaxing)
- *fill*         0x0010fdd1        0x3 
+ *fill*         0x0010fe0d        0x3 
  .rodata.dotab_stdnull
-                0x0010fdd4       0x80 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
-                0x0010fdd4                dotab_stdnull
+                0x0010fe10       0x80 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu\libsysbase.a(libsysbase_libsysbase_a-iosupport.o)
+                0x0010fe10                dotab_stdnull
  *all.rodata*(*)
  *(.gnu.linkonce.r*)
-                0x0010fe54                        . = ALIGN (0x4)
-                0x0010fe54                        __tdata_align = .
-                0x0010fe54        0x4 LONG 0x4 ALIGNOF (.tdata)
-                0x0010fe58                        . = ALIGN (0x4)
+                0x0010fe90                        . = ALIGN (0x4)
+                0x0010fe90                        __tdata_align = .
+                0x0010fe90        0x4 LONG 0x4 ALIGNOF (.tdata)
+                0x0010fe94                        . = ALIGN (0x4)
 
-.eh_frame       0x0010fe58        0x0
- .eh_frame      0x0010fe58        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crtbegin.o
+.eh_frame       0x0010fe94        0x0
+ .eh_frame      0x0010fe94        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crtbegin.o
 
-.rel.dyn        0x0010fe58        0x0
- .rel.iplt      0x0010fe58        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu/3dsx_crt0.o
- .rel.got       0x0010fe58        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu/3dsx_crt0.o
+.rel.dyn        0x0010fe94        0x0
+ .rel.iplt      0x0010fe94        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu/3dsx_crt0.o
+ .rel.got       0x0010fe94        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/../../../../arm-none-eabi/lib/armv6k/fpu/3dsx_crt0.o
 
 .ARM.extab
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x0010fe58                        __exidx_start = .
+                0x0010fe94                        __exidx_start = .
 
 .ARM.exidx
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
-                0x0010fe58                        __exidx_end = .
+                0x0010fe94                        __exidx_end = .
                 0x00110000                        . = ALIGN (0x1000)
 
 .data           0x00110000     0x1b3c
@@ -3104,155 +3103,155 @@ Linker script and memory map
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x00000000    0x2cc07
+.debug_info     0x00000000    0x2cc44
  *(.debug_info)
- .debug_info    0x00000000      0x558 main.o
- .debug_info    0x00000558     0x2273 C:/devkitPro/libctru/lib\libctru.a(console.o)
- .debug_info    0x000027cb      0xcfd C:/devkitPro/libctru/lib\libctru.a(gfx.o)
- .debug_info    0x000034c8     0x5688 C:/devkitPro/libctru/lib\libctru.a(apt.o)
- .debug_info    0x00008b50     0x5927 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
- .debug_info    0x0000e477     0x1367 C:/devkitPro/libctru/lib\libctru.a(hid.o)
- .debug_info    0x0000f7de      0xac8 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
- .debug_info    0x000102a6      0x18a C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
- .debug_info    0x00010430      0x2bf C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
- .debug_info    0x000106ef     0x1765 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
- .debug_info    0x00011e54       0x23 C:/devkitPro/libctru/lib\libctru.a(svc.o)
- .debug_info    0x00011e77       0x23 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
- .debug_info    0x00011e9a     0x113a C:/devkitPro/libctru/lib\libctru.a(linear.o)
- .debug_info    0x00012fd4      0xfcc C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
- .debug_info    0x00013fa0     0x1713 C:/devkitPro/libctru/lib\libctru.a(vram.o)
- .debug_info    0x000156b3      0xa7e C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
- .debug_info    0x00016131      0x2ae C:/devkitPro/libctru/lib\libctru.a(env.o)
- .debug_info    0x000163df      0x6d1 C:/devkitPro/libctru/lib\libctru.a(os.o)
- .debug_info    0x00016ab0     0x1a2d C:/devkitPro/libctru/lib\libctru.a(srv.o)
- .debug_info    0x000184dd     0x26f9 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
- .debug_info    0x0001abd6     0x1174 C:/devkitPro/libctru/lib\libctru.a(thread.o)
- .debug_info    0x0001bd4a      0x372 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
- .debug_info    0x0001c0bc      0xd6e C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
- .debug_info    0x0001ce2a      0x832 C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
- .debug_info    0x0001d65c      0x1e5 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
- .debug_info    0x0001d841      0x181 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
- .debug_info    0x0001d9c2      0x666 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
- .debug_info    0x0001e028      0x992 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
- .debug_info    0x0001e9ba      0x35d C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
- .debug_info    0x0001ed17      0x52e C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
- .debug_info    0x0001f245      0x142 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
- .debug_info    0x0001f387      0x14d C:/devkitPro/libctru/lib\libctru.a(appInit.o)
- .debug_info    0x0001f4d4      0x2bc C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
- .debug_info    0x0001f790     0x415b C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
- .debug_info    0x000238eb       0xdc C:/devkitPro/libctru/lib\libctru.a(path_buf.o)
- .debug_info    0x000239c7     0x8554 C:/devkitPro/libctru/lib\libctru.a(fs.o)
- .debug_info    0x0002bf1b      0x34a C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
- .debug_info    0x0002c265      0x15d C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
- .debug_info    0x0002c3c2      0x20a C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
- .debug_info    0x0002c5cc      0x20a C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
- .debug_info    0x0002c7d6       0x24 C:/devkitPro/libctru/lib\libctru.a(readtp.o)
- .debug_info    0x0002c7fa      0x139 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
- .debug_info    0x0002c933      0x10e C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
- .debug_info    0x0002ca41      0x10e C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
- .debug_info    0x0002cb4f       0x3e C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_divsi3.o)
- .debug_info    0x0002cb8d       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
- .debug_info    0x0002cbc9       0x3e C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_udivsi3.o)
+ .debug_info    0x00000000      0x595 main.o
+ .debug_info    0x00000595     0x2273 C:/devkitPro/libctru/lib\libctru.a(console.o)
+ .debug_info    0x00002808      0xcfd C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+ .debug_info    0x00003505     0x5688 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+ .debug_info    0x00008b8d     0x5927 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+ .debug_info    0x0000e4b4     0x1367 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+ .debug_info    0x0000f81b      0xac8 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+ .debug_info    0x000102e3      0x18a C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
+ .debug_info    0x0001046d      0x2bf C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
+ .debug_info    0x0001072c     0x1765 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+ .debug_info    0x00011e91       0x23 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+ .debug_info    0x00011eb4       0x23 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
+ .debug_info    0x00011ed7     0x113a C:/devkitPro/libctru/lib\libctru.a(linear.o)
+ .debug_info    0x00013011      0xfcc C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+ .debug_info    0x00013fdd     0x1713 C:/devkitPro/libctru/lib\libctru.a(vram.o)
+ .debug_info    0x000156f0      0xa7e C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
+ .debug_info    0x0001616e      0x2ae C:/devkitPro/libctru/lib\libctru.a(env.o)
+ .debug_info    0x0001641c      0x6d1 C:/devkitPro/libctru/lib\libctru.a(os.o)
+ .debug_info    0x00016aed     0x1a2d C:/devkitPro/libctru/lib\libctru.a(srv.o)
+ .debug_info    0x0001851a     0x26f9 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+ .debug_info    0x0001ac13     0x1174 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+ .debug_info    0x0001bd87      0x372 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+ .debug_info    0x0001c0f9      0xd6e C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+ .debug_info    0x0001ce67      0x832 C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
+ .debug_info    0x0001d699      0x1e5 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
+ .debug_info    0x0001d87e      0x181 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
+ .debug_info    0x0001d9ff      0x666 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
+ .debug_info    0x0001e065      0x992 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
+ .debug_info    0x0001e9f7      0x35d C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
+ .debug_info    0x0001ed54      0x52e C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
+ .debug_info    0x0001f282      0x142 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
+ .debug_info    0x0001f3c4      0x14d C:/devkitPro/libctru/lib\libctru.a(appInit.o)
+ .debug_info    0x0001f511      0x2bc C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
+ .debug_info    0x0001f7cd     0x415b C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+ .debug_info    0x00023928       0xdc C:/devkitPro/libctru/lib\libctru.a(path_buf.o)
+ .debug_info    0x00023a04     0x8554 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+ .debug_info    0x0002bf58      0x34a C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
+ .debug_info    0x0002c2a2      0x15d C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
+ .debug_info    0x0002c3ff      0x20a C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
+ .debug_info    0x0002c609      0x20a C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
+ .debug_info    0x0002c813       0x24 C:/devkitPro/libctru/lib\libctru.a(readtp.o)
+ .debug_info    0x0002c837      0x139 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
+ .debug_info    0x0002c970      0x10e C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
+ .debug_info    0x0002ca7e      0x10e C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
+ .debug_info    0x0002cb8c       0x3e C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_divsi3.o)
+ .debug_info    0x0002cbca       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_info    0x0002cc06       0x3e C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_udivsi3.o)
 
-.debug_abbrev   0x00000000     0x7231
+.debug_abbrev   0x00000000     0x722c
  *(.debug_abbrev)
- .debug_abbrev  0x00000000      0x1eb main.o
- .debug_abbrev  0x000001eb      0x5c3 C:/devkitPro/libctru/lib\libctru.a(console.o)
- .debug_abbrev  0x000007ae      0x391 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
- .debug_abbrev  0x00000b3f      0x765 C:/devkitPro/libctru/lib\libctru.a(apt.o)
- .debug_abbrev  0x000012a4      0x61f C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
- .debug_abbrev  0x000018c3      0x527 C:/devkitPro/libctru/lib\libctru.a(hid.o)
- .debug_abbrev  0x00001dea      0x393 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
- .debug_abbrev  0x0000217d      0x12f C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
- .debug_abbrev  0x000022ac      0x197 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
- .debug_abbrev  0x00002443      0x4e0 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
- .debug_abbrev  0x00002923       0x12 C:/devkitPro/libctru/lib\libctru.a(svc.o)
- .debug_abbrev  0x00002935       0x12 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
- .debug_abbrev  0x00002947      0x433 C:/devkitPro/libctru/lib\libctru.a(linear.o)
- .debug_abbrev  0x00002d7a      0x3a0 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
- .debug_abbrev  0x0000311a      0x47f C:/devkitPro/libctru/lib\libctru.a(vram.o)
- .debug_abbrev  0x00003599      0x25f C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
- .debug_abbrev  0x000037f8      0x1c5 C:/devkitPro/libctru/lib\libctru.a(env.o)
- .debug_abbrev  0x000039bd      0x2b8 C:/devkitPro/libctru/lib\libctru.a(os.o)
- .debug_abbrev  0x00003c75      0x521 C:/devkitPro/libctru/lib\libctru.a(srv.o)
- .debug_abbrev  0x00004196      0x4fa C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
- .debug_abbrev  0x00004690      0x47a C:/devkitPro/libctru/lib\libctru.a(thread.o)
- .debug_abbrev  0x00004b0a      0x1d9 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
- .debug_abbrev  0x00004ce3      0x2b0 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
- .debug_abbrev  0x00004f93      0x2f6 C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
- .debug_abbrev  0x00005289      0x10d C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
- .debug_abbrev  0x00005396       0xc7 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
- .debug_abbrev  0x0000545d      0x22e C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
- .debug_abbrev  0x0000568b      0x274 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
- .debug_abbrev  0x000058ff      0x1c2 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
- .debug_abbrev  0x00005ac1      0x199 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
- .debug_abbrev  0x00005c5a       0xa4 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
- .debug_abbrev  0x00005cfe       0x99 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
- .debug_abbrev  0x00005d97      0x160 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
- .debug_abbrev  0x00005ef7      0x63b C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
- .debug_abbrev  0x00006532       0x75 C:/devkitPro/libctru/lib\libctru.a(path_buf.o)
- .debug_abbrev  0x000065a7      0x621 C:/devkitPro/libctru/lib\libctru.a(fs.o)
- .debug_abbrev  0x00006bc8      0x1a5 C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
- .debug_abbrev  0x00006d6d       0x99 C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
- .debug_abbrev  0x00006e06      0x10a C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
- .debug_abbrev  0x00006f10      0x10a C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
- .debug_abbrev  0x0000701a       0x14 C:/devkitPro/libctru/lib\libctru.a(readtp.o)
- .debug_abbrev  0x0000702e       0x99 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
- .debug_abbrev  0x000070c7       0x7a C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
- .debug_abbrev  0x00007141       0x7a C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
- .debug_abbrev  0x000071bb       0x28 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_divsi3.o)
- .debug_abbrev  0x000071e3       0x26 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
- .debug_abbrev  0x00007209       0x28 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000000      0x1e6 main.o
+ .debug_abbrev  0x000001e6      0x5c3 C:/devkitPro/libctru/lib\libctru.a(console.o)
+ .debug_abbrev  0x000007a9      0x391 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+ .debug_abbrev  0x00000b3a      0x765 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+ .debug_abbrev  0x0000129f      0x61f C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+ .debug_abbrev  0x000018be      0x527 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+ .debug_abbrev  0x00001de5      0x393 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+ .debug_abbrev  0x00002178      0x12f C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
+ .debug_abbrev  0x000022a7      0x197 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
+ .debug_abbrev  0x0000243e      0x4e0 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+ .debug_abbrev  0x0000291e       0x12 C:/devkitPro/libctru/lib\libctru.a(svc.o)
+ .debug_abbrev  0x00002930       0x12 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
+ .debug_abbrev  0x00002942      0x433 C:/devkitPro/libctru/lib\libctru.a(linear.o)
+ .debug_abbrev  0x00002d75      0x3a0 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+ .debug_abbrev  0x00003115      0x47f C:/devkitPro/libctru/lib\libctru.a(vram.o)
+ .debug_abbrev  0x00003594      0x25f C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
+ .debug_abbrev  0x000037f3      0x1c5 C:/devkitPro/libctru/lib\libctru.a(env.o)
+ .debug_abbrev  0x000039b8      0x2b8 C:/devkitPro/libctru/lib\libctru.a(os.o)
+ .debug_abbrev  0x00003c70      0x521 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+ .debug_abbrev  0x00004191      0x4fa C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+ .debug_abbrev  0x0000468b      0x47a C:/devkitPro/libctru/lib\libctru.a(thread.o)
+ .debug_abbrev  0x00004b05      0x1d9 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+ .debug_abbrev  0x00004cde      0x2b0 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+ .debug_abbrev  0x00004f8e      0x2f6 C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
+ .debug_abbrev  0x00005284      0x10d C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
+ .debug_abbrev  0x00005391       0xc7 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
+ .debug_abbrev  0x00005458      0x22e C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
+ .debug_abbrev  0x00005686      0x274 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
+ .debug_abbrev  0x000058fa      0x1c2 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
+ .debug_abbrev  0x00005abc      0x199 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
+ .debug_abbrev  0x00005c55       0xa4 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
+ .debug_abbrev  0x00005cf9       0x99 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
+ .debug_abbrev  0x00005d92      0x160 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
+ .debug_abbrev  0x00005ef2      0x63b C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+ .debug_abbrev  0x0000652d       0x75 C:/devkitPro/libctru/lib\libctru.a(path_buf.o)
+ .debug_abbrev  0x000065a2      0x621 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+ .debug_abbrev  0x00006bc3      0x1a5 C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
+ .debug_abbrev  0x00006d68       0x99 C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
+ .debug_abbrev  0x00006e01      0x10a C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
+ .debug_abbrev  0x00006f0b      0x10a C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
+ .debug_abbrev  0x00007015       0x14 C:/devkitPro/libctru/lib\libctru.a(readtp.o)
+ .debug_abbrev  0x00007029       0x99 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
+ .debug_abbrev  0x000070c2       0x7a C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
+ .debug_abbrev  0x0000713c       0x7a C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
+ .debug_abbrev  0x000071b6       0x28 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_divsi3.o)
+ .debug_abbrev  0x000071de       0x26 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00007204       0x28 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_udivsi3.o)
 
-.debug_line     0x00000000    0x1e5e9
+.debug_line     0x00000000    0x1e62c
  *(.debug_line)
- .debug_line    0x00000000      0x203 main.o
- .debug_line    0x00000203     0x1740 C:/devkitPro/libctru/lib\libctru.a(console.o)
- .debug_line    0x00001943      0x8fe C:/devkitPro/libctru/lib\libctru.a(gfx.o)
- .debug_line    0x00002241     0x39e6 C:/devkitPro/libctru/lib\libctru.a(apt.o)
- .debug_line    0x00005c27     0x3678 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
- .debug_line    0x0000929f      0xf87 C:/devkitPro/libctru/lib\libctru.a(hid.o)
- .debug_line    0x0000a226      0x91c C:/devkitPro/libctru/lib\libctru.a(irrst.o)
- .debug_line    0x0000ab42      0x1d4 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
- .debug_line    0x0000ad16      0x436 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
- .debug_line    0x0000b14c      0x99d C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
- .debug_line    0x0000bae9      0x78f C:/devkitPro/libctru/lib\libctru.a(svc.o)
- .debug_line    0x0000c278       0x6f C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
- .debug_line    0x0000c2e7      0x672 C:/devkitPro/libctru/lib\libctru.a(linear.o)
- .debug_line    0x0000c959      0x851 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
- .debug_line    0x0000d1aa      0x8a9 C:/devkitPro/libctru/lib\libctru.a(vram.o)
- .debug_line    0x0000da53      0x43d C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
- .debug_line    0x0000de90      0x282 C:/devkitPro/libctru/lib\libctru.a(env.o)
- .debug_line    0x0000e112      0x49b C:/devkitPro/libctru/lib\libctru.a(os.o)
- .debug_line    0x0000e5ad     0x1026 C:/devkitPro/libctru/lib\libctru.a(srv.o)
- .debug_line    0x0000f5d3     0x180a C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
- .debug_line    0x00010ddd      0x693 C:/devkitPro/libctru/lib\libctru.a(thread.o)
- .debug_line    0x00011470      0x2f2 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
- .debug_line    0x00011762      0xbda C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
- .debug_line    0x0001233c      0x6bc C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
- .debug_line    0x000129f8      0x254 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
- .debug_line    0x00012c4c      0x1f5 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
- .debug_line    0x00012e41      0x592 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
- .debug_line    0x000133d3      0x80f C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
- .debug_line    0x00013be2      0x330 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
- .debug_line    0x00013f12      0x35c C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
- .debug_line    0x0001426e      0x246 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
- .debug_line    0x000144b4      0x243 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
- .debug_line    0x000146f7      0x1c9 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
- .debug_line    0x000148c0     0x1d75 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
- .debug_line    0x00016635      0x11c C:/devkitPro/libctru/lib\libctru.a(path_buf.o)
- .debug_line    0x00016751     0x6d10 C:/devkitPro/libctru/lib\libctru.a(fs.o)
- .debug_line    0x0001d461      0x2ec C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
- .debug_line    0x0001d74d      0x26a C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
- .debug_line    0x0001d9b7      0x2da C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
- .debug_line    0x0001dc91      0x2ab C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
- .debug_line    0x0001df3c       0x49 C:/devkitPro/libctru/lib\libctru.a(readtp.o)
- .debug_line    0x0001df85      0x190 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
- .debug_line    0x0001e115      0x18f C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
- .debug_line    0x0001e2a4      0x221 C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
- .debug_line    0x0001e4c5       0x73 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_divsi3.o)
- .debug_line    0x0001e538       0x4a C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
- .debug_line    0x0001e582       0x67 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_udivsi3.o)
+ .debug_line    0x00000000      0x246 main.o
+ .debug_line    0x00000246     0x1740 C:/devkitPro/libctru/lib\libctru.a(console.o)
+ .debug_line    0x00001986      0x8fe C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+ .debug_line    0x00002284     0x39e6 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+ .debug_line    0x00005c6a     0x3678 C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+ .debug_line    0x000092e2      0xf87 C:/devkitPro/libctru/lib\libctru.a(hid.o)
+ .debug_line    0x0000a269      0x91c C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+ .debug_line    0x0000ab85      0x1d4 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
+ .debug_line    0x0000ad59      0x436 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
+ .debug_line    0x0000b18f      0x99d C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+ .debug_line    0x0000bb2c      0x78f C:/devkitPro/libctru/lib\libctru.a(svc.o)
+ .debug_line    0x0000c2bb       0x6f C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
+ .debug_line    0x0000c32a      0x672 C:/devkitPro/libctru/lib\libctru.a(linear.o)
+ .debug_line    0x0000c99c      0x851 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+ .debug_line    0x0000d1ed      0x8a9 C:/devkitPro/libctru/lib\libctru.a(vram.o)
+ .debug_line    0x0000da96      0x43d C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
+ .debug_line    0x0000ded3      0x282 C:/devkitPro/libctru/lib\libctru.a(env.o)
+ .debug_line    0x0000e155      0x49b C:/devkitPro/libctru/lib\libctru.a(os.o)
+ .debug_line    0x0000e5f0     0x1026 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+ .debug_line    0x0000f616     0x180a C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+ .debug_line    0x00010e20      0x693 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+ .debug_line    0x000114b3      0x2f2 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+ .debug_line    0x000117a5      0xbda C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+ .debug_line    0x0001237f      0x6bc C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
+ .debug_line    0x00012a3b      0x254 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
+ .debug_line    0x00012c8f      0x1f5 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
+ .debug_line    0x00012e84      0x592 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
+ .debug_line    0x00013416      0x80f C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
+ .debug_line    0x00013c25      0x330 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
+ .debug_line    0x00013f55      0x35c C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
+ .debug_line    0x000142b1      0x246 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
+ .debug_line    0x000144f7      0x243 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
+ .debug_line    0x0001473a      0x1c9 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
+ .debug_line    0x00014903     0x1d75 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+ .debug_line    0x00016678      0x11c C:/devkitPro/libctru/lib\libctru.a(path_buf.o)
+ .debug_line    0x00016794     0x6d10 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+ .debug_line    0x0001d4a4      0x2ec C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
+ .debug_line    0x0001d790      0x26a C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
+ .debug_line    0x0001d9fa      0x2da C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
+ .debug_line    0x0001dcd4      0x2ab C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
+ .debug_line    0x0001df7f       0x49 C:/devkitPro/libctru/lib\libctru.a(readtp.o)
+ .debug_line    0x0001dfc8      0x190 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
+ .debug_line    0x0001e158      0x18f C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
+ .debug_line    0x0001e2e7      0x221 C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
+ .debug_line    0x0001e508       0x73 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_divsi3.o)
+ .debug_line    0x0001e57b       0x4a C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_line    0x0001e5c5       0x67 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu\libgcc.a(_udivsi3.o)
 
 .debug_frame    0x00000000     0x3f80
  *(.debug_frame)
@@ -3632,168 +3631,168 @@ LOAD linker stubs
                 0x00001250       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/15.2.0/armv6k/fpu/crtn.o
 
 .debug_loclists
-                0x00000000    0x11750
+                0x00000000    0x1173d
  .debug_loclists
-                0x00000000       0x77 main.o
+                0x00000000       0x64 main.o
  .debug_loclists
-                0x00000077     0x10cc C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x00000064     0x10cc C:/devkitPro/libctru/lib\libctru.a(console.o)
  .debug_loclists
-                0x00001143      0x591 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00001130      0x591 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
  .debug_loclists
-                0x000016d4     0x2304 C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x000016c1     0x2304 C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .debug_loclists
-                0x000039d8     0x2b4d C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x000039c5     0x2b4d C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
  .debug_loclists
-                0x00006525      0x88b C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x00006512      0x88b C:/devkitPro/libctru/lib\libctru.a(hid.o)
  .debug_loclists
-                0x00006db0      0x3a1 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+                0x00006d9d      0x3a1 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
  .debug_loclists
-                0x00007151       0x29 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
+                0x0000713e       0x29 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
  .debug_loclists
-                0x0000717a       0xb6 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
+                0x00007167       0xb6 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
  .debug_loclists
-                0x00007230      0x556 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x0000721d      0x556 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
  .debug_loclists
-                0x00007786      0x2b1 C:/devkitPro/libctru/lib\libctru.a(linear.o)
+                0x00007773      0x2b1 C:/devkitPro/libctru/lib\libctru.a(linear.o)
  .debug_loclists
-                0x00007a37      0x665 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+                0x00007a24      0x665 C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
  .debug_loclists
-                0x0000809c      0x49d C:/devkitPro/libctru/lib\libctru.a(vram.o)
+                0x00008089      0x49d C:/devkitPro/libctru/lib\libctru.a(vram.o)
  .debug_loclists
-                0x00008539       0x82 C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
+                0x00008526       0x82 C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
  .debug_loclists
-                0x000085bb       0xe1 C:/devkitPro/libctru/lib\libctru.a(env.o)
+                0x000085a8       0xe1 C:/devkitPro/libctru/lib\libctru.a(env.o)
  .debug_loclists
-                0x0000869c      0x20e C:/devkitPro/libctru/lib\libctru.a(os.o)
+                0x00008689      0x20e C:/devkitPro/libctru/lib\libctru.a(os.o)
  .debug_loclists
-                0x000088aa      0x5fb C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x00008897      0x5fb C:/devkitPro/libctru/lib\libctru.a(srv.o)
  .debug_loclists
-                0x00008ea5     0x155b C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00008e92     0x155b C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
  .debug_loclists
-                0x0000a400      0x473 C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x0000a3ed      0x473 C:/devkitPro/libctru/lib\libctru.a(thread.o)
  .debug_loclists
-                0x0000a873       0xd3 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+                0x0000a860       0xd3 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
  .debug_loclists
-                0x0000a946      0x3d7 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+                0x0000a933      0x3d7 C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
  .debug_loclists
-                0x0000ad1d      0x206 C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
+                0x0000ad0a      0x206 C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
  .debug_loclists
-                0x0000af23       0xcb C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
+                0x0000af10       0xcb C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
  .debug_loclists
-                0x0000afee      0x3c3 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
+                0x0000afdb      0x3c3 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
  .debug_loclists
-                0x0000b3b1      0x3f8 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
+                0x0000b39e      0x3f8 C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
  .debug_loclists
-                0x0000b7a9       0xba C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
+                0x0000b796       0xba C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
  .debug_loclists
-                0x0000b863       0x66 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
+                0x0000b850       0x66 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
  .debug_loclists
-                0x0000b8c9       0x2a C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
+                0x0000b8b6       0x2a C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
  .debug_loclists
-                0x0000b8f3     0x19a5 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x0000b8e0     0x19a5 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .debug_loclists
-                0x0000d298     0x3c48 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x0000d285     0x3c48 C:/devkitPro/libctru/lib\libctru.a(fs.o)
  .debug_loclists
-                0x00010ee0      0x2ba C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
+                0x00010ecd      0x2ba C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
  .debug_loclists
-                0x0001119a      0x1cb C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
+                0x00011187      0x1cb C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
  .debug_loclists
-                0x00011365       0xda C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
+                0x00011352       0xda C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
  .debug_loclists
-                0x0001143f       0xc7 C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
+                0x0001142c       0xc7 C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
  .debug_loclists
-                0x00011506       0xa5 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
+                0x000114f3       0xa5 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
  .debug_loclists
-                0x000115ab       0x88 C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
+                0x00011598       0x88 C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
  .debug_loclists
-                0x00011633      0x11d C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
+                0x00011620      0x11d C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
 
 .debug_rnglists
-                0x00000000     0x3a7d
+                0x00000000     0x3a7e
  .debug_rnglists
-                0x00000000       0x26 main.o
+                0x00000000       0x27 main.o
  .debug_rnglists
-                0x00000026      0x20b C:/devkitPro/libctru/lib\libctru.a(console.o)
+                0x00000027      0x20b C:/devkitPro/libctru/lib\libctru.a(console.o)
  .debug_rnglists
-                0x00000231       0xf4 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
+                0x00000232       0xf4 C:/devkitPro/libctru/lib\libctru.a(gfx.o)
  .debug_rnglists
-                0x00000325      0x7bf C:/devkitPro/libctru/lib\libctru.a(apt.o)
+                0x00000326      0x7bf C:/devkitPro/libctru/lib\libctru.a(apt.o)
  .debug_rnglists
-                0x00000ae4      0x57e C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
+                0x00000ae5      0x57e C:/devkitPro/libctru/lib\libctru.a(gspgpu.o)
  .debug_rnglists
-                0x00001062      0x10a C:/devkitPro/libctru/lib\libctru.a(hid.o)
+                0x00001063      0x10a C:/devkitPro/libctru/lib\libctru.a(hid.o)
  .debug_rnglists
-                0x0000116c       0x88 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
+                0x0000116d       0x88 C:/devkitPro/libctru/lib\libctru.a(irrst.o)
  .debug_rnglists
-                0x000011f4       0x13 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
+                0x000011f5       0x13 C:/devkitPro/libctru/lib\libctru.a(ctru_init.o)
  .debug_rnglists
-                0x00001207       0x23 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
+                0x00001208       0x23 C:/devkitPro/libctru/lib\libctru.a(initArgv.o)
  .debug_rnglists
-                0x0000122a       0xf9 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
+                0x0000122b       0xf9 C:/devkitPro/libctru/lib\libctru.a(syscalls.o)
  .debug_rnglists
-                0x00001323      0x25f C:/devkitPro/libctru/lib\libctru.a(svc.o)
+                0x00001324      0x25f C:/devkitPro/libctru/lib\libctru.a(svc.o)
  .debug_rnglists
-                0x00001582       0x19 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
+                0x00001583       0x19 C:/devkitPro/libctru/lib\libctru.a(stack_adjust.o)
  .debug_rnglists
-                0x0000159b       0x9e C:/devkitPro/libctru/lib\libctru.a(linear.o)
+                0x0000159c       0x9e C:/devkitPro/libctru/lib\libctru.a(linear.o)
  .debug_rnglists
-                0x00001639      0x12c C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
+                0x0000163a      0x12c C:/devkitPro/libctru/lib\libctru.a(mem_pool.o)
  .debug_rnglists
-                0x00001765      0x102 C:/devkitPro/libctru/lib\libctru.a(vram.o)
+                0x00001766      0x102 C:/devkitPro/libctru/lib\libctru.a(vram.o)
  .debug_rnglists
-                0x00001867       0x14 C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
+                0x00001868       0x14 C:/devkitPro/libctru/lib\libctru.a(3dslink.o)
  .debug_rnglists
-                0x0000187b       0x1a C:/devkitPro/libctru/lib\libctru.a(env.o)
+                0x0000187c       0x1a C:/devkitPro/libctru/lib\libctru.a(env.o)
  .debug_rnglists
-                0x00001895       0x7a C:/devkitPro/libctru/lib\libctru.a(os.o)
+                0x00001896       0x7a C:/devkitPro/libctru/lib\libctru.a(os.o)
  .debug_rnglists
-                0x0000190f      0x185 C:/devkitPro/libctru/lib\libctru.a(srv.o)
+                0x00001910      0x185 C:/devkitPro/libctru/lib\libctru.a(srv.o)
  .debug_rnglists
-                0x00001a94      0x417 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
+                0x00001a95      0x417 C:/devkitPro/libctru/lib\libctru.a(synchronization.o)
  .debug_rnglists
-                0x00001eab       0xaa C:/devkitPro/libctru/lib\libctru.a(thread.o)
+                0x00001eac       0xaa C:/devkitPro/libctru/lib\libctru.a(thread.o)
  .debug_rnglists
-                0x00001f55       0x38 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
+                0x00001f56       0x38 C:/devkitPro/libctru/lib\libctru.a(mappable.o)
  .debug_rnglists
-                0x00001f8d      0x15e C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
+                0x00001f8e      0x15e C:/devkitPro/libctru/lib\libctru.a(ptmsysm.o)
  .debug_rnglists
-                0x000020eb       0xef C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
+                0x000020ec       0xef C:/devkitPro/libctru/lib\libctru.a(srvpm.o)
  .debug_rnglists
-                0x000021da       0x22 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
+                0x000021db       0x22 C:/devkitPro/libctru/lib\libctru.a(rbtree_find.o)
  .debug_rnglists
-                0x000021fc       0x13 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
+                0x000021fd       0x13 C:/devkitPro/libctru/lib\libctru.a(rbtree_init.o)
  .debug_rnglists
-                0x0000220f      0x131 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
+                0x00002210      0x131 C:/devkitPro/libctru/lib\libctru.a(rbtree_insert.o)
  .debug_rnglists
-                0x00002340      0x13b C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
+                0x00002341      0x13b C:/devkitPro/libctru/lib\libctru.a(rbtree_remove.o)
  .debug_rnglists
-                0x0000247b       0x47 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
+                0x0000247c       0x47 C:/devkitPro/libctru/lib\libctru.a(rbtree_rotate.o)
  .debug_rnglists
-                0x000024c2       0x14 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
+                0x000024c3       0x14 C:/devkitPro/libctru/lib\libctru.a(allocateHeaps.o)
  .debug_rnglists
-                0x000024d6       0x13 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
+                0x000024d7       0x13 C:/devkitPro/libctru/lib\libctru.a(appExit.o)
  .debug_rnglists
-                0x000024e9       0x13 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
+                0x000024ea       0x13 C:/devkitPro/libctru/lib\libctru.a(appInit.o)
  .debug_rnglists
-                0x000024fc       0x14 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
+                0x000024fd       0x14 C:/devkitPro/libctru/lib\libctru.a(ctru_exit.o)
  .debug_rnglists
-                0x00002510      0x1f2 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
+                0x00002511      0x1f2 C:/devkitPro/libctru/lib\libctru.a(archive_dev.o)
  .debug_rnglists
-                0x00002702     0x12a4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
+                0x00002703     0x12a4 C:/devkitPro/libctru/lib\libctru.a(fs.o)
  .debug_rnglists
-                0x000039a6       0x61 C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
+                0x000039a7       0x61 C:/devkitPro/libctru/lib\libctru.a(rbtree_iterator.o)
  .debug_rnglists
-                0x00003a07       0x14 C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
+                0x00003a08       0x14 C:/devkitPro/libctru/lib\libctru.a(decode_utf8.o)
  .debug_rnglists
-                0x00003a1b       0x14 C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
+                0x00003a1c       0x14 C:/devkitPro/libctru/lib\libctru.a(utf16_to_utf8.o)
  .debug_rnglists
-                0x00003a2f       0x14 C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
+                0x00003a30       0x14 C:/devkitPro/libctru/lib\libctru.a(utf8_to_utf16.o)
  .debug_rnglists
-                0x00003a43       0x13 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
+                0x00003a44       0x13 C:/devkitPro/libctru/lib\libctru.a(decode_utf16.o)
  .debug_rnglists
-                0x00003a56       0x13 C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
+                0x00003a57       0x13 C:/devkitPro/libctru/lib\libctru.a(encode_utf16.o)
  .debug_rnglists
-                0x00003a69       0x14 C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
+                0x00003a6a       0x14 C:/devkitPro/libctru/lib\libctru.a(encode_utf8.o)
 
 .debug_line_str
                 0x00000000      0x200
